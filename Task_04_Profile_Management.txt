@@ -1,0 +1,5 @@
+Card #4: Profile Management
+
+- View user profile
+- Update name, email, profile picture
+- Validate inputs before saving
